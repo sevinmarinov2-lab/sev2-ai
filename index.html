@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Надежда всеки ден!</title>
+  <meta name="description" content="Библейски цитати за надежда, мир и сила всеки ден.">
+  <meta name="theme-color" content="#fbf8f2">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="index.html" aria-label="Надежда всеки ден - начало">
+        <span>Надежда <em>всеки ден!</em></span>
+      </a>
+      <nav class="site-nav" aria-label="Основна навигация">
+        <a href="#daily">Цитат за деня</a>
+        <a href="#topics">Трудности</a>
+        <a href="#about">За сайта</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Слово, което остава</p>
+          <h1>Надежда<br><span>всеки ден!</span></h1>
+          <p class="hero-lead">Библейски думи за моментите, в които имаш нужда от светлина, мир и сила.</p>
+          <a class="button button-wood" href="#daily">Прочети днешния цитат <span>↓</span></a>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="winter-card">
+            <span>Вяра</span>
+            <span>Надежда</span>
+            <span>Любов</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="daily-section" id="daily">
+      <div class="wrap">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Днешно слово</p>
+          <h2>Цитат за деня</h2>
+          <p>Един стих, към който можеш да се връщаш отново.</p>
+        </div>
+        <article class="daily-card reveal" aria-live="polite">
+          <span class="quote-mark">“</span>
+          <p class="quote-bg" id="dailyQuoteBg"></p>
+          <p class="quote-en" id="dailyQuoteEn"></p>
+          <p class="quote-reference" id="dailyQuoteRef"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="topics-section" id="topics">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Когато ти е трудно</p>
+          <h2>Намери дума за своя момент</h2>
+          <p>Избери тема и отвори постоянна колекция от библейски цитати.</p>
+        </div>
+        <div class="topic-toolbar reveal">
+          <label class="search-label" for="topicSearch">Търси тема</label>
+          <input id="topicSearch" type="search" placeholder="Например: мир, страх, любов..." autocomplete="off">
+        </div>
+        <div class="topic-grid" id="topicGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>Не намерихме такава тема.</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">За този сайт</p>
+          <h2>Малко място за тишина и надежда.</h2>
+          <p>Тук няма бързане. Има място да спреш, да прочетеш един стих и да продължиш с малко повече светлина.</p>
+          <a class="text-link" href="#topics">Разгледай темите <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">Надежда всеки ден!</div>
+      <p>Библейски цитати за всеки ден.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
